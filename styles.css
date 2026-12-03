@@ -86,7 +86,6 @@ header {
     background-color: var(--color-neutral-light);
 }
 
-.mainmenu:popover-open {
     display: flex;
     flex-direction: column;
 }
