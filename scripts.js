@@ -2,12 +2,14 @@
 // Ik heb twee interacties voor deze hamburger menu. Eerste button is de .menu-button die ik wil gaan selecteren. 
 // Dan om hem te sluiten, heb ik een .close-button om het hamburger menu weer te sluiten.
 
-const hamburgerbutton = document.querySelector('.menu-button');
+const menubutton = document.querySelector('.menu-button');
+const closebutton = document.querySelector('.close-button');
 
 // 2. Wacht tot iemand erop klikt.
 // Allebei de buttons moeten luisteren naar een "click" voordat ze hun opdracht doorvoeren.
 
-hamburgerbutton.addEventListener("click", openMenu);
+menubutton.addEventListener("click", openMenu);
+closebutton.addEventListener("click", closeMenu);
 
 console.log()
 // 3. Verander de class van mijn <nav>, zodat deze zichtbaar wordt.
@@ -19,4 +21,8 @@ console.log()
 function openMenu() {
   document.querySelector('nav').classList.add('mainmenu-open');
 
+}
+
+function closeMenu() {
+    document.querySelector('nav').classList.remove('mainmenu-open');
 }
