@@ -289,16 +289,14 @@ header {
     }
 
     .mainmenu {
-        display: flex;
-        flex-direction: row;
         position: static;
-        width: auto;
-        height: auto;
-        margin: 0;
+        translate: none;
+        transition: none;
+        flex-direction: row;
         margin-right: auto;
         padding: 0;
-        border: none;
         background: none;
+    
     }
 
     .mainmenu ul {
