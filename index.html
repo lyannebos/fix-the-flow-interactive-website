@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tekenmethodes</title>
+  <link rel="stylesheet" href="https://use.typekit.net/amj1ims.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yrsa:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://lyannebos.github.io/look-and-feel-styleguide/styleguide-visual-thinking.css">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="logo">
+      <img src="assets/logo.svg" alt="Home" width="75" height="75">
+    </a>
+
+    <nav id="mainmenu" class="mainmenu" popover>
+      <button type="button" popovertarget="mainmenu" popovertargetaction="hide" class="close-button">
+        <img src="assets/kruis.svg" alt="Menu sluiten">
+      </button>
+
+      <ul>
+        <li><a href="#">Oefenen</a></li>
+        <li><a href="#">Verdiepen</a></li>
+        <li><a href="inspiratie.html">Inspiratie</a></li>
+        <li><a href="#">Over</a></li>
+        <li class="material-mobile"><a href="#">Materiaal indienen</a></li>
+      </ul>
+    </nav>
+
+    <a href="#zoeken" class="search-button">
+      <img src="assets/zoeken.svg" alt="Zoeken">
+    </a>
+
+    <a href="#" class="account">
+      <img src="assets/account.svg" alt="Account">
+    </a>
+
+    <a href="#" class="favorites">
+      <img src="assets/favorieten.svg" alt="Favorieten">
+    </a>
+
+    <a href="#" class="material">Materiaal indienen</a>
+
+    <button type="button" popovertarget="mainmenu" class="menu-button">
+      <img src="assets/hamburger.svg" alt="Menu">
+    </button>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><span class="active">Tekenmethodes</span></li>
+      </ol>
+    </nav>
+
+    <h1>Tekenmethodes</h1>
+    <div class="zoekrij">
+      <form class="zoekbalk">
+        <label for="zoeken">
+          <span>Zoek een tekenmethode</span>
+          <input type="search" id="zoeken" name="zoeken" placeholder="Zoeken">
+        </label>
+      </form>
+
+      <button type="button" popovertarget="filterpaneel" class="filter-knop">
+        <img src="assets/filters.svg" alt="Filters">
+      </button>
+    </div>
+
+    <div id="filterpaneel" popover class="filters">
+
+      <button type="button" popovertarget="filterpaneel" popovertargetaction="hide" class="close-button">
+        <img src="assets/kruis.svg" alt="Filters sluiten">
+      </button>
+
+      <ul>
+        <li>
+          <button type="button" data-categorie="alles">
+            <img src="assets/bekijk-alles.svg" alt="icoontje van een oog">
+            Bekijk alles
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="vraag">
+            <img src="assets/op-vraag.svg" alt="icoontje van een vraagteken">
+            Op vraag
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="reflecteren">
+            <img src="assets/leren-over-jezelf-en-reflecteren.svg" alt="icoontje van een denkwolkje">
+            Leren over jezelf en Reflecteren
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="onderzoeken">
+            <img src="assets/onderzoeken-en-begrijpen.svg" alt="icoontje van een pen">
+            Onderzoeken en Begrijpen
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="creatief">
+            <img src="assets/creatief-denken.svg" alt="icoonje van een pen met gloeilampje">
+            Creatief denken
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="organiseren">
+            <img src="assets/Organiseren-en-plannen.svg" alt="icoontje met planners">
+            Organiseren en Plannen
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="communiceren">
+            <img src="assets/communiceren-en-presenteren.svg" alt="icoontje met spraakwolkjes">
+            Communiceren en Presenteren
+          </button>
+        </li>
+
+        <li>
+          <button type="button" data-categorie="leren">
+            <img src="assets/leren-over-anderen.svg" alt="icoontje van twee pennen met een hartje">
+            Leren over anderen
+          </button>
+        </li>
+      </ul>
+    </div>
+
+
+    <section>
+      <h2>Leren over jezelf en Reflecteren</h2>
+      <ul class="tekenmethodes">
+
+        <li>
+          <a href="https://www.youtube.com/watch?v=UQa9sK42OOM">
+            <img src=""
+              alt="Bekijk de kennisclip over activiteiten, uitdagingen en doelen">
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/roadmap.webp" alt="">
+            <h3>Roadmap</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/cirkel-van-gezichtspunten.webp" alt="">
+            <h3>Cirkel van gezichtspunten</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/over-5-jaar.webp" alt="">
+            <h3>Over 5 jaar</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/diversiteitscirkel.webp" alt="">
+            <h3>Diversiteitscirkel</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/metafoor.webp" alt="">
+            <h3>Metafoor</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/kwaliteiten-tekenen.webp" alt="">
+            <h3>Kwaliteiten tekenen</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/stroomschema.webp" alt="">
+            <h3>stroomschema</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/mijn-gebruiksaanwijzing.webp" alt="">
+            <h3>Mijn gebruiksaanwijzing</h3>
+          </a>
+        </li>
+
+        <li>
+          <a href="#">
+            <img src="assets/stop-start-doorgaan.webp" alt="">
+            <h3>Stop-start-doorgaan</h3>
+          </a>
+        </li>
+
+      </ul>
+
+      <p>
+        Welke methodes kan ik gebruiken om een reflectief vakproces visueel te maken?
+      </p>
+    </section>
+
+    <nav class="pages">
+      <ol>
+        <li><a href="tekenmethodes.html" class="active">1</a></li>
+        <li><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+      </ol>
+    </nav>
+  </main>
+
+  <footer>
+    <img src="assets/logo.svg" alt="" width="75" height="75">
+
+    <ul class="socials">
+      <li><a href="https://www.instagram.com/charley_muhren/"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+      <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+      <li><a href="#"><img src="assets/linkedin.svg" alt="LinkedIn"></a></li>
+    </ul>
+
+
+    <ul class="footer">
+      <li><a href="#">Oefenen</a></li>
+      <li><a href="#">Verdiepen</a></li>
+      <li><a href="inspiratie.html">Inspiratie</a></li>
+      <li><a href="#">Over</a></li>
+    </ul>
+
+
+    <p>&copy; 2026 Company Distributors.</p>
+    <p>Designed &amp; developed by Charley Muhren</p>
+
+    <ul class="policies">
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Cookies</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>
