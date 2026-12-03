@@ -92,6 +92,10 @@ header {
     transition: translate .3s;
 }
 
+.mainmenu-open {
+   translate: 0% 0%;
+
+}
 }
 
 .close-button {
