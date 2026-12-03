@@ -88,6 +88,10 @@ header {
 
     display: flex;
     flex-direction: column;
+    translate: 100% 0%;
+    transition: translate .3s;
+}
+
 }
 
 .close-button {
