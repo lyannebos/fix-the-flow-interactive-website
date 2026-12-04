@@ -86,12 +86,15 @@ header {
     flex-direction: column;
     translate: 100% 0%;
     transition: translate .3s;
+
+    .mainmenu-open {
+        translate: 0% 0%;
+
+    }
+
 }
 
-.mainmenu-open {
-   translate: 0% 0%;
 
-}
 
 .menu-button:focus-visible,
 .close-button:focus-visible {
@@ -145,7 +148,7 @@ header {
     display: inline-block;
     margin: 0 0.25rem;
     content: ">";
-    color:var(--dark-accent);
+    color: var(--dark-accent);
 }
 
 .breadcrumb .active {
@@ -226,7 +229,7 @@ header {
     list-style: none;
     display: grid;
     gap: .5em;
-    font-family:"Yrsa";
+    font-family: "Yrsa";
 }
 
 .filters ul button {
@@ -296,7 +299,7 @@ header {
         margin-right: auto;
         padding: 0;
         background: none;
-    
+
     }
 
     .mainmenu ul {
