@@ -87,10 +87,11 @@ header {
     translate: 100% 0%;
     transition: translate .3s;
 
-    .mainmenu-open {
-        translate: 0% 0%;
 
-    }
+}
+
+.mainmenu-open {
+    translate: 0% 0%;
 
 }
 
